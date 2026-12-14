@@ -7,6 +7,7 @@ A curated list of instagram username checker tools and the pages around them: wh
 > [Try Supapush - schedule and queue posts across 10 networks from one composer](https://supapush.com?utm_source=github&utm_medium=ugc&utm_campaign=awesome-instagram-username-checker&utm_content=readme-top&utm_term=tier-r) - an alternative worth trying for the part that comes after the name check, when the same handle lives on several networks.
 
 ## Checkers
+- [Best IG Captions Instagram Username Checker](https://bestigcaptions.com/instagram-username-checker/) - free tool to check Instagram username availability and find alternatives.
 
 - [Hopper HQ Instagram Name Checker](https://www.hopperhq.com/tools/instagram-name-checker/) - single-network Instagram availability check, part of Hopper HQ's free tools.
 - [Instant Username Search](https://instantusername.com/) - checks availability across multiple platforms as you type.
